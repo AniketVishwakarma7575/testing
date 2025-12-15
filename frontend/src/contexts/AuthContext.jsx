@@ -45,7 +45,7 @@ export function AuthProvider({ children }) {
     const unsubscribe = onAuthStateChanged(auth, (user) => {
       if (user) {
         // Check if the user's email is the admin email
-        const adminEmail = ['kaifbscit101@gmail.com','panchirisonal@gmail.com'];
+        const adminEmail = ['kaifbscit101@gmail.com','panchirisonal@gmail.com','aniketv123456ishwakarma@gmail.com'];
         const userIsAdmin = adminEmail.includes(user.email);
         setCurrentUser({
           ...user,

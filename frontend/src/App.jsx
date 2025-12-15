@@ -19,6 +19,9 @@ import EditProduct from './pages/Admin/EditProduct';
 import Wishlist from './pages/Wishlist';
 import Cart from './pages/Cart';
 import Checkout from './pages/Checkout';
+import OrderSuccess from './pages/OrderSuccess';
+import OrderFailure from './pages/OrderFailure';
+import MyOrders from './pages/MyOrders';
 import { Toaster } from 'react-hot-toast';
 
 // Protected Route Component
@@ -50,6 +53,30 @@ function App() {
                 element={
                   <ProtectedRoute>
                     <Checkout />
+                  </ProtectedRoute>
+                }
+              />
+              <Route
+                path="/order-success"
+                element={
+                  <ProtectedRoute>
+                    <OrderSuccess />
+                  </ProtectedRoute>
+                }
+              />
+              <Route
+                path="/order-failure"
+                element={
+                  <ProtectedRoute>
+                    <OrderFailure />
+                  </ProtectedRoute>
+                }
+              />
+              <Route
+                path="/orders"
+                element={
+                  <ProtectedRoute>
+                    <MyOrders />
                   </ProtectedRoute>
                 }
               />
